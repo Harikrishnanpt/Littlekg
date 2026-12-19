@@ -1,0 +1,24 @@
+{
+  "name": "littlekg-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001"
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "bcryptjs": "^3.0.3",
+    "cookie": "^1.1.1",
+    "jose": "^6.2.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.6.1",
+    "next": "^14.0.0",
+    "nodemailer": "^8.0.5",
+    "pdfkit": "^0.18.0",
+    "razorpay": "^2.9.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
